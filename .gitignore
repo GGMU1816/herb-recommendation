@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+result*/
+validation*/
+*.csv
+*.npz
+!data/*.csv
+!features/*.npz
+*.pt
+*.zip
